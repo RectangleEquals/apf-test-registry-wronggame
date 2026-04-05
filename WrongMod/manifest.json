@@ -1,0 +1,16 @@
+{
+  "mod_id": "archipelago.wronggame.somemod",
+  "name": "Wrong Game Mod",
+  "version": "1.0.0",
+  "description": "A mod for a different game. Should NOT appear in the Palworld mod list despite the repo's misleading topic tag.",
+  "depends": [],
+  "incompatible": [],
+  "capabilities": {
+    "items": [
+      { "name": "Wrong Game Item", "type": "progression" }
+    ],
+    "locations": [
+      { "name": "Wrong Game Location" }
+    ]
+  }
+}
